@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casamance Départ Zéro - Guide Agri 2026</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; line-height: 1.6; }
+        header { background: #228B22; color: white; padding: 0; text-align: center; position: relative; }
+        .header-banner { width: 100%; height: 350px; object-fit: cover; }
+        .header-text { position: absolute; bottom: 20px; left: 0; right: 0; background: rgba(0,0,0,0.5); padding: 15px; }
+        nav { background: #333; color: white; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        section { padding: 20px; margin: 20px auto; max-width: 1100px; background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1, h2, h3 { color: #228B22; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #228B22; color: white; }
+        .timeline { position: relative; max-width: 1000px; margin: 40px auto; }
+        .timeline::after { content: ''; position: absolute; width: 6px; background: #228B22; top: 0; bottom: 0; left: 50%; margin-left: -3px; }
+        .container { padding: 10px 40px; position: relative; background-color: inherit; width: 50%; }
+        .left { left: 0; }
+        .right { left: 50%; }
+        .content { padding: 20px 30px; background: #e8f5e9; position: relative; border-radius: 6px; }
+        .content::after { content: ''; position: absolute; top: 15px; width: 0; height: 0; border-style: solid; }
+        .left .content::after { right: -15px; border-width: 15px 0 15px 15px; border-color: transparent transparent transparent #e8f5e9; }
+        .right .content::after { left: -15px; border-width: 15px 15px 15px 0; border-color: transparent #e8f5e9 transparent transparent; }
+        footer { background: #333; color: white; text-align: center; padding: 10px; margin-top: 40px; }
+        .highlight { background: #fffacd; padding: 10px; border-left: 5px solid #228B22; margin: 10px 0; }
+        img.section-img { width: 100%; max-height: 400px; object-fit: cover; border-radius: 8px; margin: 15px 0; display: block; }
+        .culture-grid { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin: 20px 0; }
+        .culture-item { flex: 1 1 300px; text-align: center; }
+        .culture-item img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
+        .links-list { list-style: none; padding: 0; }
+        .links-list li { margin: 15px 0; }
+        .links-list a { 
+            display: inline-block; 
+            background: #228B22; 
+            color: white; 
+            padding: 12px 20px; 
+            border-radius: 6px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            transition: background 0.3s; 
+        }
+        .links-list a:hover { background: #1e6e1e; }
+        .links-list small { display: block; margin-top: 5px; color: #555; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://thumbs.dreamstime.com/b/landscape-near-diouloulou-landscape-near-diouloulou-rice-crops-region-casamance-senegal-221834962.jpg" alt="Paysage luxuriant de la Casamance - rizières et palmiers" class="header-banner">
+    <div class="header-text">
+        <h1>Casamance Départ Zéro</h1>
+        <p>Guide complet 2026 pour un jeune débutant sans capital – De Dakar à la terre rentable en Casamance (Kolda / Ziguinchor)</p>
+        <p>Date : Mars 2026 – Ton projet : Terre familiale + aides gouvernementales</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#choix-zone">Kolda vs Ziguinchor</a>
+    <a href="#cultures">Cultures recommandées</a>
+    <a href="#etapes">Étapes détaillées</a>
+    <a href="#aides">Aides & Subventions</a>
+    <a href="#liens">Liens utiles</a>
+    <a href="#business">Business Plan</a>
+    <a href="#risques">Risques</a>
+    <a href="#actions">Actions immédiates</a>
+</nav>
+
+<section id="accueil">
+    <h2>Pourquoi ce projet est parfait pour toi en 2026 ?</h2>
+    <img src="https://assets.thenewhumanitarian.org/s3fs-public/styles/social_large/public/images/200911041909140918.jpg?itok=8lQ2KFJq" alt="Jeune Sénégalais travaillant la terre en Casamance" class="section-img">
+    <p>Tu es jeune, au chômage à Dakar, sans diplôme ni capital, mais motivé, bon en français et avec famille en Casamance (terre gratuite !). L'agriculture en Casamance est en pleine relance :</p>
+    <ul>
+        <li>Climat pluvieux abondant (1000-1500 mm/an) → moins besoin d'irrigation coûteuse.</li>
+        <li>Gouvernement priorise souveraineté alimentaire : subventions massives pour jeunes (DER/FJ jusqu'à 2-5M FCFA/projet simple, ANIDA Agropole Sud \~95% achevé pour transformation anacarde/mangue).</li>
+        <li>Prix arachide fixe : 305 FCFA/kg (plancher garanti campagne 2025/2026, SONACOS + marchés locaux).</li>
+        <li>Potentiel : Démarre petit (0,5-1 ha) → revenus 1-3M FCFA net année 1 → réinvestis pour 5-15M/an en année 3.</li>
+    </ul>
+    <div class="highlight">Avantage clé : Terre familiale = 0 FCFA location. Commence pratico-pratique + aides gratuites/subventionnées.</div>
+</section>
+
+<section id="choix-zone">
+    <h2>Kolda vs Ziguinchor : Comparaison détaillée 2026</h2>
+    <img src="https://c8.alamy.com/comp/B3W057/casamance-senegal-B3W057.jpg" alt="Paysage typique Casamance - verdure et palmiers" class="section-img">
+    <table>
+        <tr><th>Critère</th><th>Kolda (Haute Casamance)</th><th>Ziguinchor (Basse Casamance)</th><th>Recommandation pour toi</th></tr>
+        <tr><td>Climat</td><td>Plus chaud/continental, pluies variables</td><td>Plus doux (océan + fleuve), humidité stable</td><td>Ziguinchor : moins stress cultures</td></tr>
+        <tr><td>Sols & Cultures phares</td><td>Fertiles bas-fonds : arachide, manioc, maïs, anacarde</td><td>Alluviaux : anacarde (leader), mangue, riz, piment</td><td>Kolda cash rapide ; Ziguinchor long terme + export</td></tr>
+        <tr><td>Projets 2026</td><td>Agropole Sud (maïs/anacarde), DER/FJ actif</td><td>Agropole Sud 95% (Adéane), transformation mangue/anacarde, ANIDA</td><td>Ziguinchor plus dynamique (emplois + valeur ajoutée)</td></tr>
+        <tr><td>Marché & Vente</td><td>Local + RN6 Dakar</td><td>Port, ville grande, export Gambie/Guinée</td><td>Ziguinchor : vente WhatsApp/marché plus facile</td></tr>
+        <tr><td>Adaptation depuis Dakar</td><td>Plus rural/isolement</td><td>Ville + rural mixte (hôpital, internet)</td><td>Ziguinchor transition douce</td></tr>
+    </table>
+    <p><strong>Conseil final</strong> : Choisis là où ta famille est la plus impliquée (soutien + terre dispo). Si égal, priorise Ziguinchor pour Agropole Sud (transformation = marge x10 sur anacarde/mangue).</p>
+</section>
+
+<section id="cultures">
+    <h2>Cultures recommandées pour débutant sans capital</h2>
+    <p>Commence sur 0,5-1 ha familial. Mélange : cycle court (cash vite) + résistant + subventions.</p>
+    
+    <div class="culture-grid">
+        <div class="culture-item">
+            <img src="https://www.waapp-ppaao.org/sites/default/files/anacarde.jpg" alt="Anacarde sur l'arbre - Casamance">
+            <p><strong>Anacarde</strong> (long terme)</p>
+        </div>
+        <div class="culture-item">
+            <img src="https://www.ecofund.org/upload/images/cache/news/325/720x540/wild-mango-tree.jpg" alt="Manguiers en Casamance">
+            <p><strong>Mangue</strong> (long terme)</p>
+        </div>
+        <div class="culture-item">
+            <img src="https://i.ytimg.com/vi/oPX9v64dllE/maxresdefault.jpg" alt="Champ de piment au Sénégal">
+            <p><strong>Piment</strong></p>
+        </div>
+        <div class="culture-item">
+            <img src="http://www.waapp-ppaao.org/sites/default/files/field/image/manioc-a_0.jpg" alt="Feuilles de manioc">
+            <p><strong>Manioc</strong></p>
+        </div>
+    </div>
+
+    <table>
+        <tr><th>Culture</th><th>Cycle</th><th>Rendement moyen Casamance (ha)</th><th>Prix 2026 approx.</th><th>Revenus potentiels 1 ha</th><th>Pourquoi top pour toi ?</th></tr>
+        <tr><td>Arachide</td><td>3-4 mois</td><td>800-1200 kg/ha</td><td>305 FCFA/kg (plancher garanti)</td><td>244-366k FCFA</td><td>Prix stable, semences subventionnées, vente SONACOS facile</td></tr>
+        <tr><td>Manioc</td><td>8-12 mois</td><td>8-15 t/ha</td><td>150-250 FCFA/kg tubercules</td><td>1,2-3,75M FCFA (progressif)</td><td>Faible entretien, résiste sécheresse, feuilles + tubercules vendus</td></tr>
+        <tr><td>Piment</td><td>3-4 mois</td><td>500-1000 kg/ha</td><td>500-1500 FCFA/kg</td><td>250k-1,5M FCFA</td><td>Marge haute, cash rapide, conservation facile (séché)</td></tr>
+    </table>
+    <p>Bonus long terme (plantation bordure) : Anacarde (700 FCFA/kg brut → 10-15k transformé via Agropole Sud).</p>
+</section>
+
+<section id="etapes">
+    <h2>Étapes détaillées – Roadmap 2026</h2>
+    <img src="https://www.worldbank.org/content/dam/photos/780x439/2016/oct-3/sn-a-message-from-senegalese-youth-farmers-agriculture-is-full-of-opportunities-for-success-homepage-780x439.jpg" alt="Jeune agriculteur sénégalais fier de sa récolte" class="section-img">
+    <div class="timeline">
+        <div class="container left">
+            <div class="content">
+                <h3>Mars 2026 : Préparation</h3>
+                <p>1. Contacte famille : terre dispo ? Kolda/Ziguinchor ?<br>2. Pars sur place (bus \~10-15k FCFA).<br>3. Inscris-toi DER/FJ antenne locale (subvention clé).<br>4. Contacte ANCAR pour conseils gratuits terrain.</p>
+            </div>
+        </div>
+        <div class="container right">
+            <div class="content">
+                <h3>Avril-Juin 2026 : Plantation</h3>
+                <p>5. Choisis 0,5-1 ha.<br>6. Semences : familiales + subvention DER/ANCAR (arachide souvent gratuite).<br>7. Plante arachide/piment (avril-mai), manioc boutures.<br>8. Travaille journalier (5-10k/jour) pour cash.</p>
+            </div>
+        </div>
+        <div class="container left">
+            <div class="content">
+                <h3>Juillet-Décembre 2026 : Récolte & Vente</h3>
+                <p>9. Entretien + ANCAR.<br>10. Récolte piment (juillet-sept), arachide (oct-déc), manioc ongoing.<br>11. Vends marché local / WhatsApp groupes "Vente Casamance".<br>12. Réinvestis bénéfices.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="aides">
+    <h2>Aides & Subventions 2026 (priorité DER/FJ !)</h2>
+    <ul>
+        <li><strong>DER/FJ</strong> : Subventions jeunes agri (500k-5M FCFA). Antennes : Ziguinchor (vérifie der.sn ou ANPEJ sud), Kolda (antenne départementale). Dossier : business plan simple + motivation.</li>
+        <li><strong>ANIDA Agropole Sud</strong> : 95% achevé (Adéane), focus transformation anacarde/mangue. Inscris-toi pour plants/appui.</li>
+        <li><strong>ANCAR</strong> : Agents gratuits terrain (conseils, formations courtes).</li>
+        <li>Autres : ISRA semences, Agri-jeunes IFAD.</li>
+    </ul>
+</section>
+
+<section id="liens">
+    <h2>Liens utiles & Sites officiels 2026</h2>
+    <p>Clique directement pour accéder aux plateformes, déposer un dossier ou trouver une antenne locale :</p>
+    <ul class="links-list">
+        <li><a href="https://www.der.sn/" target="_blank">DER/FJ – Site officiel</a><small>Infos générales, actualités et antennes régionales</small></li>
+        <li><a href="https://financement.der.sn/" target="_blank">Portail financement DER/FJ</a><small>Dépose ton dossier en ligne (business plan + pièces)</small></li>
+        <li><a href="https://www.anida.sn/" target="_blank">ANIDA – Site officiel</a><small>Fermes Naatangué, appui insertion agricole</small></li>
+        <li><a href="https://ancar.gouv.sn/" target="_blank">ANCAR – Site officiel</a><small>Conseils gratuits, formations, agents de proximité</small></li>
+        <li><a href="https://agropole.sn/agropole-sud" target="_blank">Agropole Sud (Adéane)</a><small>Détails sur le parc agro-industriel Sud, transformation anacarde/mangue</small></li>
+        <li><a href="https://sonacos.sn/" target="_blank">SONACOS – Site officiel</a><small>Prix arachide garanti, points de collecte</small></li>
+    </ul>
+    <p class="highlight">Astuce : Vérifie toujours les antennes locales (Ziguinchor/Kolda) sur ces sites ou appelle directement. Les numéros et adresses sont souvent mis à jour là-bas !</p>
+</section>
+
+<section id="business">
+    <h2>Business Plan Simplifié (1 ha année 1)</h2>
+    <table>
+        <tr><th>Item</th><th>Détail</th><th>Coût/Revenu estimés</th></tr>
+        <tr><td>Investissement initial</td><td>Outils, intrants basiques</td><td>300-600k FCFA (journaliers + DER)</td></tr>
+        <tr><td>Revenus bruts</td><td>Arachide + piment + manioc</td><td>2-4M FCFA</td></tr>
+        <tr><td>Charges</td><td>Main-d'œuvre, transport</td><td>800k-1,5M FCFA</td></tr>
+        <tr><td>Bénéfice net</td><td>Année 1</td><td>1-2,5M FCFA (réinvesti)</td></tr>
+    </table>
+    <p>Année 2-3 : Agrandis + transforme → 5-15M/an.</p>
+</section>
+
+<section id="risques">
+    <h2>Risques & Solutions</h2>
+    <ul>
+        <li><strong>Climatique/ravageurs</strong> : Diversifie + semences certifiées + ANCAR.</li>
+        <li><strong>Prix bas/informel</strong> : Vente directe (WhatsApp) + groupement.</li>
+        <li><strong>Manque cash</strong> : Journalier + subventions DER.</li>
+        <li><strong>Adaptation</strong> : Commence petit, famille aide, moustiquaire/palu.</li>
+    </ul>
+</section>
+
+<section id="actions">
+    <h2>Actions immédiates (dès cette semaine – début Mars 2026)</h2>
+    <ol>
+        <li>Appelle famille : "Terre dispo ? Zone préférée ?"</li>
+        <li>Va sur der.sn → trouve antenne Ziguinchor/Kolda (ou appelle ANPEJ sud).</li>
+        <li>Prépare sac → pars en Casamance d'ici 1-2 semaines.</li>
+        <li>Sur place : Inscris-toi DER/FJ + contact ANCAR.</li>
+    </ol>
+    <p><strong>Courage !</strong> Beaucoup démarrent comme toi et réussissent. Contacte-moi pour personnaliser (ton projet, dossier administratifs, aides et conseils, ...). 🌴🌱💪🇸🇳</p>
+</section>
+
+<footer>
+    <p>Guide créé pour une personne lambda – Mars 2026 – Bonne chance !</p>
+</footer>
+
+</body>
+</html>
